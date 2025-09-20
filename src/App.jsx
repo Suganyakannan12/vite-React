@@ -10,7 +10,7 @@ function App() {
     <div className="font-sans bg-white text-gray-500">
       {/* Navbar */}
       
-      <header className="flex justify-between items-center px-7 py-4 shadow-md sticky top-0 bg-black z-50">
+      <header className="flex justify-between items-center px-7 py-4 shadow-md sticky top-0 bg-gray-600 z-50">
         <h1 className="text-2xl font-bold"> <AiOutlineApple />Apple</h1>
         
 
